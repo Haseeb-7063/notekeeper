@@ -1,0 +1,19 @@
+name: note_keeper
+description: A simple notes app with Flutter.
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/SplashScreen.png
+
+environment:
+  sdk: '^3.7.0'  # Ensure this line is added to specify the SDK version
